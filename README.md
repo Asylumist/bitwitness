@@ -267,7 +267,7 @@ Custom YARA rules can also be loaded by specifying a path.
 
 ## Author
 
-**Rohit**
+**prateek**
 
 ## License
 
