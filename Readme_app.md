@@ -34,7 +34,7 @@ pip install customtkinter pefile requests Pillow fpdf2
 
 ```bash
 cd c:\Users\ROHIT\OneDrive\Desktop\BiyWitness
-venv\Scripts\python.exe gui_app.py
+
 ```
 
 ### Option 2: Using System Python
